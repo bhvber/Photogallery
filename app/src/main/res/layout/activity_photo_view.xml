@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="#121212">
+    android:background="#FFF0F5">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -17,23 +18,24 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="← Назад"
-            android:textColor="#FFFFFF" />
+            android:textColor="#4A2C34" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="22 дек, 14:15"
-            android:textColor="#E0E0E0"
+            android:textColor="#7D5660"
             android:layout_marginStart="16dp" />
     </LinearLayout>
 
-    <View
+    <com.google.android.material.card.MaterialCardView
         android:id="@+id/fullPhotoPreview"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
         android:layout_margin="16dp"
-        android:background="#4A6572" />
+        app:cardCornerRadius="16dp"
+        app:cardBackgroundColor="#E6B8C3" />
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -46,6 +48,8 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Редактировать"
+            android:textColor="#FFFFFF"
+            app:backgroundTint="#C86D85"
             android:layout_marginEnd="12dp" />
 
         <Button
@@ -54,6 +58,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Удалить"
-            android:textColor="#FFFFFF" />
+            android:textColor="#4A2C34"
+            app:strokeColor="#C86D85" />
     </LinearLayout>
 </LinearLayout>

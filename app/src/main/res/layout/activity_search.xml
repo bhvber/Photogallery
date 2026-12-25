@@ -4,7 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="#FEF7FF">
+    android:background="#FFF0F5">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -18,13 +18,16 @@
             android:layout_width="match_parent"
             android:layout_height="48dp"
             android:hint="Поиск фото, мест, дат..."
+            android:textColor="#4A2C34"
+            android:textColorHint="#8C6570"
             android:paddingHorizontal="16dp"
-            android:background="#ECE6F0" />
+            android:background="#FCE4EC" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Категории"
+            android:textColor="#4A2C34"
             android:textStyle="bold"
             android:layout_marginTop="16dp"
             android:layout_marginBottom="8dp" />
@@ -37,19 +40,25 @@
                 android:id="@+id/chipPeople"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Люди" />
+                android:text="Люди"
+                android:textColor="#4A2C34"
+                app:chipBackgroundColor="#FADADD" />
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/chipPlaces"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Места" />
+                android:text="Места"
+                android:textColor="#4A2C34"
+                app:chipBackgroundColor="#FADADD" />
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/chipDocs"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Документы" />
+                android:text="Документы"
+                android:textColor="#4A2C34"
+                app:chipBackgroundColor="#FADADD" />
         </com.google.android.material.chip.ChipGroup>
     </LinearLayout>
 
@@ -57,5 +66,8 @@
         android:id="@+id/bottomNav"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:background="#FCE4EC"
+        app:itemIconTint="#4A2C34"
+        app:itemTextColor="#4A2C34"
         app:menu="@menu/bottom_nav_menu" />
 </LinearLayout>

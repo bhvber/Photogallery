@@ -4,7 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="#FEF7FF">
+    android:background="#FFF0F5">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -19,30 +19,37 @@
             android:text="Настройки"
             android:textSize="24sp"
             android:textStyle="bold"
+            android:textColor="#4A2C34"
             android:layout_marginBottom="16dp" />
 
         <com.google.android.material.materialswitch.MaterialSwitch
             android:id="@+id/switchDarkTheme"
             android:layout_width="match_parent"
             android:layout_height="48dp"
-            android:text="Тёмная тема" />
+            android:text="Тёмная тема"
+            android:textColor="#4A2C34" />
 
         <com.google.android.material.materialswitch.MaterialSwitch
             android:id="@+id/switchTrash"
             android:layout_width="match_parent"
             android:layout_height="48dp"
-            android:text="Автоочистка корзины (30 дней)" />
+            android:text="Автоочистка корзины (30 дней)"
+            android:textColor="#4A2C34" />
 
         <com.google.android.material.materialswitch.MaterialSwitch
             android:id="@+id/switchWifi"
             android:layout_width="match_parent"
             android:layout_height="48dp"
-            android:text="Синхронизация только по Wi-Fi" />
+            android:text="Синхронизация только по Wi-Fi"
+            android:textColor="#4A2C34" />
     </LinearLayout>
 
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/bottomNav"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:background="#FCE4EC"
+        app:itemIconTint="#4A2C34"
+        app:itemTextColor="#4A2C34"
         app:menu="@menu/bottom_nav_menu" />
 </LinearLayout>

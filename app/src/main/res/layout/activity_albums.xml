@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#FEF7FF">
+    android:background="#FFF0F5">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -18,7 +18,7 @@
             android:text="Альбомы"
             android:textSize="24sp"
             android:textStyle="bold"
-            android:textColor="#1D1B20"
+            android:textColor="#4A2C34"
             android:layout_marginBottom="12dp" />
 
         <LinearLayout
@@ -32,13 +32,17 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Избранное"
+                android:textColor="#4A2C34"
+                app:chipBackgroundColor="#FADADD"
                 android:layout_marginEnd="8dp" />
 
             <com.google.android.material.chip.Chip
                 android:id="@+id/chipTrash"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Корзина" />
+                android:text="Корзина"
+                android:textColor="#4A2C34"
+                app:chipBackgroundColor="#FADADD" />
         </LinearLayout>
 
         <GridLayout
@@ -53,13 +57,14 @@
                 android:layout_columnWeight="1"
                 android:layout_margin="6dp"
                 app:cardCornerRadius="16dp"
-                app:cardBackgroundColor="#B5D8EB">
+                app:cardBackgroundColor="#FADADD">
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_gravity="bottom|start"
                     android:padding="12dp"
                     android:text="Камера (1240)"
+                    android:textColor="#4A2C34"
                     android:textStyle="bold" />
             </com.google.android.material.card.MaterialCardView>
 
@@ -70,13 +75,14 @@
                 android:layout_columnWeight="1"
                 android:layout_margin="6dp"
                 app:cardCornerRadius="16dp"
-                app:cardBackgroundColor="#D0BCFF">
+                app:cardBackgroundColor="#F4C2C2">
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_gravity="bottom|start"
                     android:padding="12dp"
                     android:text="Учёба (45)"
+                    android:textColor="#4A2C34"
                     android:textStyle="bold" />
             </com.google.android.material.card.MaterialCardView>
         </GridLayout>
@@ -89,6 +95,8 @@
         android:layout_above="@id/bottomNav"
         android:layout_alignParentEnd="true"
         android:layout_margin="16dp"
+        app:backgroundTint="#E89CAE"
+        app:tint="#4A2C34"
         android:src="@android:drawable/ic_input_add" />
 
     <com.google.android.material.bottomnavigation.BottomNavigationView
@@ -96,5 +104,8 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_alignParentBottom="true"
+        android:background="#FCE4EC"
+        app:itemIconTint="#4A2C34"
+        app:itemTextColor="#4A2C34"
         app:menu="@menu/bottom_nav_menu" />
 </RelativeLayout>
